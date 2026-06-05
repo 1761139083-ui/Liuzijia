@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="720 100 240 130" fill="none">
+  <style>
+    .marker-pulse-outer { transform-origin: 830.6px 156.7px; animation: mp1 2.4s ease-out infinite; }
+    .marker-pulse-inner { transform-origin: 830.6px 156.7px; animation: mp2 2.4s ease-out infinite 0.6s; }
+    @keyframes mp1 { 0% { r: 6; opacity: 0.7; } 100% { r: 18; opacity: 0; } }
+    @keyframes mp2 { 0% { r: 4; opacity: 0.8; } 100% { r: 12; opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="oceanGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+  <rect x="720" y="100" width="240" height="130" fill="url(#oceanGrad2)"/>
+  <g fill="#94a3b8" stroke="#64748b" stroke-width="0.6" opacity="0.9">
+    <path d="M488,52 L548,42 L612,38 L678,48 L742,62 L802,82 L852,108 L882,138 L892,168 L878,192 L848,208 L808,212 L768,204 L728,192 L688,178 L648,166 L608,152 L568,138 L528,124 L502,108 L488,88 L486,68 Z"/>
+    <path d="M708,168 L752,160 L798,168 L832,188 L842,212 L828,232 L798,242 L768,236 L738,222 L718,202 Z"/>
+    <path d="M772,198 L808,208 L828,228 L818,252 L788,262 L762,252 L752,228 Z"/>
+    <path d="M782,258 L818,250 L848,262 L858,288 L842,308 L812,312 L788,298 L778,278 Z"/>
+  </g>
+  <ellipse cx="831" cy="157" rx="42" ry="30" fill="rgba(200,169,81,0.12)" stroke="rgba(200,169,81,0.45)" stroke-width="1" stroke-dasharray="5 4"/>
+  <g>
+    <circle class="marker-pulse-outer" cx="830.6" cy="156.7" r="6" fill="rgba(200,169,81,0.5)"/>
+    <circle class="marker-pulse-inner" cx="830.6" cy="156.7" r="4" fill="rgba(200,169,81,0.6)"/>
+    <circle cx="830.6" cy="156.7" r="5" fill="#c8a951" stroke="#0f2744" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="刘子嘉 - 广播电视学专业 · 媒体传播与内容创作">
+  <title>刘子嘉 | 个人简历</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 滚动进度条 -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- 顶部导航 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">刘子嘉
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">关于</a></li>
+        <li><a href="#education" class="nav-link">教育</a></li>
+        <li><a href="#experience" class="nav-link">经历</a></li>
+        <li><a href="#skills" class="nav-link">技能</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-icon" id="langToggle" title="切换语言" aria-label="切换语言">
+          <span class="lang-label">EN</span>
+        </button>
+        <button class="btn-icon" id="themeToggle" title="切换主题" aria-label="切换主题">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-icon" id="printBtn" title="打印简历" aria-label="打印简历">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Hero 区域 -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content reveal">
+        <div class="world-map-wrap">
+          <div class="world-map-frame">
+            <img src="images/world-map.svg" alt="世界地图 · 淮安市位置" class="world-map-svg">
+            <div class="map-marker-tag">
+              <span class="map-marker-dot"></span>
+              <span data-i18n="map.huaian">淮安市 · 江苏省 · 中国</span>
+            </div>
+          </div>
+          <div class="map-caption">
+            <span class="status-dot"></span>
+            <span data-i18n="map.location">江苏 · 淮安</span>
+          </div>
+        </div>
+        <div class="hero-text">
+          <p class="hero-greeting" data-i18n="hero.greeting">您好，我是</p>
+          <h1 class="hero-name">刘子嘉</h1>
+          <p class="hero-title">
+            <span class="typing-text" id="typingText"></span>
+            <span class="typing-cursor">|</span>
+          </p>
+          <p class="hero-desc" data-i18n="hero.desc">广播电视学专业 · 擅长内容创作与视觉传播 · 具备媒体行业实习与学生会管理经验</p>
+          <div class="hero-tags">
+            <span class="hero-tag" data-i18n="hero.tag1">内容创作</span>
+            <span class="hero-tag" data-i18n="hero.tag2">视觉设计</span>
+            <span class="hero-tag" data-i18n="hero.tag3">团队协作</span>
+            <span class="hero-tag" data-i18n="hero.tag4">数据分析</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero.contact">联系我</a>
+            <a href="#experience" class="btn btn-outline" data-i18n="hero.experience">查看经历</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <span class="stat-number" data-count="3.654" data-decimals="3">0</span>
+          <span class="stat-label" data-i18n="stat.gpa">GPA 3.854/ 4.0</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="1">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label" data-i18n="stat.rank">专业排名</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label" data-i18n="stat.events">组织活动</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="2">0</span>
+          <span class="stat-label" data-i18n="stat.intern">实习经历</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-num">01</span>
+          <div>
+            <h2 data-i18n="section.about">基本信息</h2>
+            <p class="section-sub" data-i18n="section.about.sub">Personal Information</p>
+          </div>
+        </div>
+        <div class="about-grid reveal">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.name">姓名</span>
+              <span class="info-card-value">刘子嘉</span>
+            </div>
+          </div>          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.phone">电话</span>
+              <a href="tel:15396900596" class="info-card-value link">18915155163</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.email">邮箱</span>
+              <a href="mailto:1761139083@qq.com" class="info-card-value link">1336870606@qq.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.birth">出生年月</span>
+              <span class="info-card-value">2005年11月</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.school">毕业院校</span>
+              <span class="info-card-value">淮阴师范学院</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.major">专业</span>
+              <span class="info-card-value">广播电视学</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.graduate">毕业时间</span>
+              <span class="info-card-value">2027年6月</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <span class="info-card-label" data-i18n="info.political">政治面貌</span>
+              <span class="info-card-value">共青团员</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 教育背景 -->
+    <section class="section section-alt" id="education">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-num">02</span>
+          <div>
+            <h2 data-i18n="section.education">教育背景</h2>
+            <p class="section-sub" data-i18n="section.education.sub">Education Background</p>
+          </div>
+        </div>
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>淮阴师范学院</h3>
+                  <p class="timeline-meta" data-i18n="edu.hy.degree">广播电视学 · 本科</p>
+                </div>
+                <span class="timeline-badge">2023.09 — 2027.06</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="edu.hy.l1">主修课程：新闻采访与写作、广播电视编导、摄影艺术、数字媒体技术、视觉传达设计、PS 等</li>
+                <li data-i18n="edu.hy.l2">GPA：3.854/4.0，专业排名前 1%</li>
+                <li data-i18n="edu.hy.l3">获奖情况：校内奖学金、三好学生等荣誉</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>清华大学附属中学</h3>
+                  <p class="timeline-meta" data-i18n="edu.jh.degree">高中 · 普通高中</p>
+                </div>
+                <span class="timeline-badge">2020.09 — 2023.06</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="edu.jh.l1">校内主持多项活动，表现优异，综合素质良好</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 经历 -->
+    <section class="section" id="experience">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-num">03</span>
+          <div>
+            <h2 data-i18n="section.experience">实践与校园经历</h2>
+            <p class="section-sub" data-i18n="section.experience.sub">Experience & Leadership</p>
+          </div>
+        </div>
+        <div class="tab-bar reveal" id="expTabs">
+          <button class="tab-btn active" data-tab="all" data-i18n="tab.all">全部</button>
+          <button class="tab-btn" data-tab="intern" data-i18n="tab.intern">实习实践</button>
+          <button class="tab-btn" data-tab="campus" data-i18n="tab.campus">校园经历</button>
+        </div>
+        <div class="exp-grid reveal" id="expGrid">
+          <article class="exp-card" data-category="intern">
+            <div class="exp-card-top">
+              <div class="exp-icon intern">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <span class="exp-date">2025.07 — 2025.08</span>
+            </div>
+            <h3 data-i18n="exp.tv.title">电视台实习生</h3>
+            <p class="exp-company">淮安电视台</p>
+            <ul class="exp-list">
+              <li data-i18n="exp.tv.l1">参与新闻采访与编辑工作，协助完成多条新闻报道</li>
+              <li data-i18n="exp.tv.l2">熟悉视觉传达与媒体操作技能，熟悉新闻制作流程</li>
+            </ul>
+          </article>
+          <article class="exp-card" data-category="intern">
+            <div class="exp-card-top">
+              <div class="exp-icon volunteer">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <span class="exp-date">2025.07 — 2025.08</span>
+            </div>
+            <h3 data-i18n="exp.vol.title">暑期社会实践</h3>
+            <p class="exp-company" data-i18n="exp.vol.company">社区志愿者</p>
+            <ul class="exp-list">
+              <li data-i18n="exp.vol.l1">参与社区服务与公益活动，积极响应社区需求</li>
+              <li data-i18n="exp.vol.l2">协助组织文化活动，提升沟通与协调能力</li>
+            </ul>
+          </article>
+          <article class="exp-card" data-category="campus">
+            <div class="exp-card-top">
+              <div class="exp-icon campus">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="exp-date">2025.09 — 2026.06</span>
+            </div>
+            <h3 data-i18n="exp.union.title">对上宣传部 · 部长</h3>
+            <p class="exp-company" data-i18n="exp.union.company">淮阴师范学院学生会</p>
+            <ul class="exp-list">
+              <li data-i18n="exp.union.l1">组织社区活动 10+ 场，服务师生 100 余人</li>
+              <li data-i18n="exp.union.l2">协调部门工作，提升团队执行力</li>
+              <li data-i18n="exp.union.l3">获得师生评价认可</li>
+            </ul>
+          </article>
+          <article class="exp-card" data-category="campus">
+            <div class="exp-card-top">
+              <div class="exp-icon campus">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <span class="exp-date">2024.09 — 2028.06</span>
+            </div>
+            <h3 data-i18n="exp.class.title">团支书</h3>
+            <p class="exp-company" data-i18n="exp.class.company">2023级广播电视学4班</p>
+            <ul class="exp-list">
+              <li data-i18n="exp.class.l1">负责班级日常事务，服务同学 12 名，及时传达通知信息</li>
+              <li data-i18n="exp.class.l2">协助班主任开展班级工作，组织活动 40+ 次</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section section-alt" id="skills">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-num">04</span>
+          <div>
+            <h2 data-i18n="section.skills">技能与特长</h2>
+            <p class="section-sub" data-i18n="section.skills.sub">Skills & Competencies</p>
+          </div>
+        </div>
+        <div class="skills-layout reveal">
+          <div class="skills-left">
+            <div class="skill-tags-wrap">
+              <span class="skill-chip">新闻采访与写作</span>
+              <span class="skill-chip">深度报道写作</span>
+              <span class="skill-chip">Photoshop</span>
+              <span class="skill-chip">视频剪辑</span>
+              <span class="skill-chip">社会调查与统计分析</span>
+              <span class="skill-chip">视觉传达设计</span>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <div class="skill-bar-head"><span data-i18n="skill.writing">新闻采访与写作</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-head"><span data-i18n="skill.report">深度报道写作</span><span class="skill-pct">70%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-head"><span>Photoshop</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-head"><span data-i18n="skill.edit">视频剪辑</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-bar-row">
+                <div class="skill-bar-head"><span data-i18n="skill.data">社会调查与统计分析</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skills-right">
+            <div class="radar-wrap">
+              <canvas id="skillRadar" width="280" height="280"></canvas>
+            </div>
+            <div class="eval-card">
+              <h3 data-i18n="skill.eval.title">自我评价</h3>
+              <p data-i18n="skill.eval.text">本人性格开朗，责任心强，具备良好的沟通协调能力与团队合作精神。热爱新闻事业，擅长新闻采访与写作，具有一定的视觉传达与媒体制作能力，期待在媒体与传播领域持续成长与发展。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section contact-section" id="contact">
+      <div class="section-inner">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <h2 data-i18n="contact.title">期待与您交流</h2>
+            <p data-i18n="contact.desc">如果您认为我的背景与贵司岗位匹配，欢迎随时联系。我将尽快回复您的消息。</p>
+            <div class="contact-links">
+              <a href="tel:18915155163" class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                18915155163
+              </a>
+              <a href="mailto:1336870606@qq.com" class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                1336870606@qq.com
+              </a>
+            </div>
+          </div>
+          <div class="contact-right">
+            <div class="contact-map-wrap">
+              <img src="images/world-map-focus.svg" alt="淮安市位置" class="contact-map-svg">
+            </div>
+            <p class="contact-map-label" data-i18n="map.huaian">淮安市 · 江苏省 · 中国</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer.text">© 2026 刘子嘉 · 感谢您的阅读</p>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
